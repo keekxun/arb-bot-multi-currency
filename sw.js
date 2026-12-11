@@ -1,4 +1,4 @@
-const CACHE = 'arb-multi-v15';
+const CACHE = 'arb-multi-v16';
 const SHELL = ['./arb-bot-multi-currency.html', './manifest.json', './icon.svg'];
 
 self.addEventListener('install', e => {
